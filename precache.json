@@ -1,0 +1,31 @@
+{
+ "version": "c0d2ef102087",
+ "files": [
+  "admin.html",
+  "admin.js",
+  "app.js",
+  "content/earth.json",
+  "content/kumamoto.json",
+  "fallback/00-day.jpg",
+  "fallback/01-dawn.jpg",
+  "fallback/02-blue.jpg",
+  "fallback/03-sunset.jpg",
+  "fallback/06-day.jpg",
+  "fallback/08-sunset.jpg",
+  "fallback/index.json",
+  "index.html",
+  "manifest.webmanifest",
+  "styles/admin.css",
+  "styles/earth.css",
+  "tenants/_template.json",
+  "tenants/care-gentle.json",
+  "tenants/default.json",
+  "tenants/globe.json",
+  "tenants/gov-water.json",
+  "tenants/sales-tsmc.json",
+  "vendor/maplibre-gl-worker.mjs",
+  "vendor/maplibre-gl.LICENSE.txt",
+  "vendor/maplibre-gl.css",
+  "vendor/maplibre-gl.mjs"
+ ]
+}

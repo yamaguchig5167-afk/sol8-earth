@@ -1,0 +1,11 @@
+:root { color-scheme: dark; --bg:#08131C; --ink:#E7EEF1; --ice:#A9CBD8; --line:rgba(169,203,216,.3); }
+body { margin:0; background:var(--bg); color:var(--ink); font: 18px/1.6 "BIZ UDPGothic","Yu Gothic UI",sans-serif; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px; }
+h1 { font-size: 28px; letter-spacing: .08em; } h2 { font-size: 20px; }
+.card { display:grid; gap:12px; padding:24px; margin:24px 0; border:1px solid var(--line); border-radius:16px; }
+label { color:var(--ice); } .row { display:flex; gap:10px; align-items:center; color:var(--ink); }
+input, select { font:inherit; padding:12px 14px; min-height:56px; background:#0f2230; color:var(--ink); border:1px solid var(--line); border-radius:10px; }
+button { font:inherit; min-height:56px; padding:0 24px; border-radius:28px; border:0; background:var(--ink); color:var(--bg); font-weight:700; cursor:pointer; }
+.actions { display:flex; gap:24px; align-items:center; } .link { color:var(--ice); }
+.note { color:var(--ice); font-size:16px; } .msg { min-height:1.6em; color:#D8AF75; }
+table { border-collapse: collapse; } td { padding:4px 16px 4px 0; border-bottom:1px solid var(--line); font-variant-numeric: tabular-nums; }

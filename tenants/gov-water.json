@@ -1,0 +1,34 @@
+{
+  "id": "gov-water",
+  "name": "自治体・公共施設向け（阿蘇の水が熊本の暮らしに届くまで）",
+  "content": "kumamoto",
+  "tour": [
+    "aso-caldera",
+    "kusasenri",
+    "shirakawa",
+    "ezuko",
+    "kumamoto-castle"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "zh-TW"
+  ],
+  "defaultLang": "ja",
+  "qr": {
+    "enabled": true,
+    "utm": {
+      "source": "sol8earth",
+      "medium": "maxhub",
+      "campaign": "gov-water"
+    }
+  },
+  "features": {
+    "clouds": true,
+    "seasons": true,
+    "lowStimulus": false
+  },
+  "exaggeration": 1.5,
+  "idleSeconds": 90,
+  "dwellSeconds": 14
+}

@@ -1,0 +1,34 @@
+{
+  "id": "sales-tsmc",
+  "name": "商談用コース（宇宙→菊陽→台湾の半導体拠点）",
+  "content": "earth",
+  "intro": "quick",
+  "tour": [
+    "kikuyo-jasm",
+    "hsinchu",
+    "taichung",
+    "tainan"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "zh-TW"
+  ],
+  "defaultLang": "ja",
+  "qr": {
+    "enabled": true,
+    "utm": {
+      "source": "sol8earth",
+      "medium": "maxhub",
+      "campaign": "sales-tsmc"
+    }
+  },
+  "features": {
+    "clouds": true,
+    "seasons": true,
+    "lowStimulus": false
+  },
+  "exaggeration": 1.5,
+  "idleSeconds": 60,
+  "dwellSeconds": 8
+}

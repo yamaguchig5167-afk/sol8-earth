@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cyberjapandata.gsi.go.jp https://s3.amazonaws.com/elevation-tiles-prod/ https://gibs.earthdata.nasa.gov; connect-src 'self' https://cyberjapandata.gsi.go.jp https://s3.amazonaws.com/elevation-tiles-prod/ https://gibs.earthdata.nasa.gov; worker-src 'self' blob:; base-uri 'none'; form-action 'none'">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Sol8 EARTH 端末設定</title>
+  <link rel="stylesheet" href="./styles/admin.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>Sol8 EARTH 端末設定</h1>
+    <p class="note">この画面の設定は、この端末の中だけに保存されます。顧客情報・パスワード・鍵はここに置きません。</p>
+    <form id="pinForm" class="card">
+      <label for="pin">暗証番号（誤操作防止）</label>
+      <input id="pin" inputmode="numeric" autocomplete="off" maxlength="8">
+      <button type="submit">開く</button>
+      <p id="pinMsg" class="msg" role="alert"></p>
+    </form>
+    <form id="settings" class="card" hidden>
+      <label for="tenant">顧客設定（tenants/◯◯.json の ◯◯）</label>
+      <input id="tenant" pattern="[a-z0-9-]{1,40}" required>
+      <label for="quality">描画品質</label>
+      <select id="quality">
+        <option value="auto">Auto（fps を見て自動）</option>
+        <option value="eco">Eco（軽い・陰影と雲なし）</option>
+        <option value="standard">Standard</option>
+        <option value="cinematic">Cinematic（高精細・重い）</option>
+      </select>
+      <label for="gentle">低刺激モード</label>
+      <select id="gentle">
+        <option value="">顧客設定に従う</option>
+        <option value="1">オン（ゆっくり・回転小さめ）</option>
+        <option value="0">オフ</option>
+      </select>
+      <label class="row"><input type="checkbox" id="fps"> fps と読み込み数を表示（調整用）</label>
+      <label for="newPin">暗証番号を変える（4〜8桁の数字。変えないときは空のまま）</label>
+      <input id="newPin" inputmode="numeric" autocomplete="off" maxlength="8">
+      <div class="actions">
+        <button type="submit">保存して展示へ戻る</button>
+        <a href="./" class="link">保存せずに戻る</a>
+      </div>
+      <p id="msg" class="msg" role="status"></p>
+    </form>
+    <section id="statsCard" class="card" hidden>
+      <h2>利用の記録（この端末・匿名）</h2>
+      <p class="note">触れた回数・選ばれた場所・QR を表示した回数です。個人を特定する情報は記録しません。QR が実際に読まれた数は、行き先のサイト側の解析（utm）で数えます。</p>
+      <table id="stats"></table>
+      <button type="button" id="exportStats">CSV で書き出す</button>
+    </section>
+  </main>
+  <script type="module" src="./admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+{
+  "id": "kumamoto",
+  "series": "Sol8 EARTH KUMAMOTO",
+  "title": { "ja": "空から巡る熊本", "en": "Kumamoto from the Sky", "zh-TW": "從空中遊覽熊本" },
+  "home": { "lng": 130.93, "lat": 32.72, "zoom": 8.6, "pitch": 55, "bearing": 20 },
+  "bounds": [[129.6, 31.6], [131.9, 33.4]],
+  "sunAt": { "lat": 32.88, "lng": 131.0 },
+  "elevationSource": "国土地理院 標高API（1mレーザ）2026-12-06 取得",
+  "spots": [
+    {
+      "id": "aso-caldera",
+      "area": { "ja": "阿蘇", "en": "Aso", "zh-TW": "阿蘇" },
+      "name": { "ja": "阿蘇カルデラ", "en": "Aso Caldera", "zh-TW": "阿蘇火山口盆地" },
+      "kana": "あそカルデラ",
+      "lng": 131.055, "lat": 32.93, "elevation": null,
+      "camera": { "lng": 131.03, "lat": 32.885, "zoom": 10.9, "pitch": 68, "bearing": 8 },
+      "text": {
+        "ja": "大きな噴火でできた、くぼ地。ぐるりと囲む外輪山の内側に、町と田畑が広がります。",
+        "en": "A vast hollow left by great eruptions. Towns and rice fields spread inside the ring of outer mountains.",
+        "zh-TW": "由巨大噴發形成的窪地。環狀外輪山之內，城鎮與田野一望無際。"
+      }
+    },
+    {
+      "id": "daikanbo",
+      "area": { "ja": "阿蘇", "en": "Aso", "zh-TW": "阿蘇" },
+      "name": { "ja": "大観峰", "en": "Daikanbo", "zh-TW": "大觀峰" },
+      "kana": "だいかんぼう",
+      "lng": 131.0672, "lat": 32.9964, "elevation": 935,
+      "camera": { "lng": 131.064, "lat": 33.012, "zoom": 12.2, "pitch": 74, "bearing": 168 },
+      "text": {
+        "ja": "外輪山の北の展望所。カルデラと阿蘇五岳を見わたせます。朝は雲海が出ることも。",
+        "en": "A lookout on the northern rim, facing the caldera and the five peaks of Aso. Sea of clouds on some mornings.",
+        "zh-TW": "位於外輪山北側的展望台，可眺望火山口盆地與阿蘇五岳。清晨偶有雲海。"
+      }
+    },
+    {
+      "id": "kusasenri",
+      "area": { "ja": "阿蘇", "en": "Aso", "zh-TW": "阿蘇" },
+      "name": { "ja": "草千里ヶ浜", "en": "Kusasenri", "zh-TW": "草千里濱" },
+      "kana": "くさせんりがはま",
+      "lng": 131.0535, "lat": 32.8822, "elevation": 1133,
+      "camera": { "lng": 131.040, "lat": 32.868, "zoom": 13.4, "pitch": 70, "bearing": 35 },
+      "text": {
+        "ja": "火山の火口あとに広がる草原と池。奥には今も煙を上げる中岳が見えます。",
+        "en": "Grassland and ponds inside old volcanic craters, with smoking Nakadake beyond.",
+        "zh-TW": "在火山口遺跡上延展的草原與池塘，遠方可見仍在冒煙的中岳。"
+      }
+    },
+    {
+      "id": "nakadake",
+      "area": { "ja": "阿蘇", "en": "Aso", "zh-TW": "阿蘇" },
+      "name": { "ja": "阿蘇中岳", "en": "Mt. Nakadake", "zh-TW": "阿蘇中岳" },
+      "kana": "あそなかだけ",
+      "lng": 131.087, "lat": 32.8845, "elevation": 1238,
+      "camera": { "lng": 131.070, "lat": 32.872, "zoom": 13.6, "pitch": 72, "bearing": 50 },
+      "text": {
+        "ja": "今も活動を続ける火山。火口の見学は、その日の規制情報を確かめてから。",
+        "en": "An active volcano. Check the day's access restrictions before visiting the crater.",
+        "zh-TW": "至今仍在活動的火山。參觀火山口前，請先確認當日的管制資訊。"
+      }
+    },
+    {
+      "id": "shirakawa",
+      "area": { "ja": "南阿蘇", "en": "Minamiaso", "zh-TW": "南阿蘇" },
+      "name": { "ja": "白川水源", "en": "Shirakawa Spring", "zh-TW": "白川水源" },
+      "kana": "しらかわすいげん",
+      "lng": 131.0823, "lat": 32.8236, "elevation": 474,
+      "camera": { "lng": 131.078, "lat": 32.812, "zoom": 14.2, "pitch": 66, "bearing": 20 },
+      "text": {
+        "ja": "阿蘇に降った雨が地下をくぐって湧き出す水源。熊本を流れる白川のはじまりのひとつ。",
+        "en": "Rain that fell on Aso wells up here after passing underground — one of the sources of the Shirakawa River.",
+        "zh-TW": "降在阿蘇的雨水穿過地下後在此湧出，是流經熊本的白川源頭之一。"
+      }
+    },
+    {
+      "id": "ezuko",
+      "area": { "ja": "熊本市", "en": "Kumamoto City", "zh-TW": "熊本市" },
+      "name": { "ja": "江津湖", "en": "Lake Ezu", "zh-TW": "江津湖" },
+      "kana": "えづこ",
+      "lng": 130.7365, "lat": 32.779, "elevation": 6,
+      "camera": { "lng": 130.722, "lat": 32.765, "zoom": 13.6, "pitch": 62, "bearing": 40 },
+      "text": {
+        "ja": "街の中にある、わき水の湖。阿蘇からの地下水が、この街の暮らしを支えています。",
+        "en": "A spring-fed lake in the middle of the city. Groundwater from Aso supports everyday life here.",
+        "zh-TW": "位於市區中的湧泉湖。來自阿蘇的地下水，支撐著這座城市的生活。"
+      }
+    },
+    {
+      "id": "kumamoto-castle",
+      "area": { "ja": "熊本市", "en": "Kumamoto City", "zh-TW": "熊本市" },
+      "name": { "ja": "熊本城", "en": "Kumamoto Castle", "zh-TW": "熊本城" },
+      "kana": "くまもとじょう",
+      "lng": 130.7058, "lat": 32.8062, "elevation": 52,
+      "camera": { "lng": 130.700, "lat": 32.799, "zoom": 15.2, "pitch": 64, "bearing": 30 },
+      "text": {
+        "ja": "加藤清正が築いた城。2016年の熊本地震で大きな被害を受け、いまも復旧が続いています。",
+        "en": "Built by Kato Kiyomasa. Badly damaged in the 2016 Kumamoto earthquakes, its restoration continues today.",
+        "zh-TW": "由加藤清正所築。2016年熊本地震中嚴重受損，修復工程至今仍在進行。"
+      }
+    },
+    {
+      "id": "kumagawa",
+      "area": { "ja": "人吉", "en": "Hitoyoshi", "zh-TW": "人吉" },
+      "name": { "ja": "球磨川", "en": "Kuma River", "zh-TW": "球磨川" },
+      "kana": "くまがわ",
+      "lng": 130.7666, "lat": 32.2115, "elevation": 132,
+      "camera": { "lng": 130.735, "lat": 32.195, "zoom": 12.6, "pitch": 68, "bearing": 70 },
+      "text": {
+        "ja": "人吉盆地を流れ、山あいをぬけて八代海へ注ぐ川。流れの速い川として知られます。",
+        "en": "Flowing through the Hitoyoshi Basin and the mountains to the Yatsushiro Sea, it is known for its swift current.",
+        "zh-TW": "流經人吉盆地、穿越山間注入八代海，以水流湍急聞名。"
+      }
+    },
+    {
+      "id": "amakusa",
+      "area": { "ja": "天草", "en": "Amakusa", "zh-TW": "天草" },
+      "name": { "ja": "天草の島々", "en": "Amakusa Islands", "zh-TW": "天草群島" },
+      "kana": "あまくさ",
+      "lng": 130.426, "lat": 32.516, "elevation": null,
+      "camera": { "lng": 130.47, "lat": 32.555, "zoom": 11.4, "pitch": 66, "bearing": 225 },
+      "text": {
+        "ja": "大小の島が海に連なる天草。島と島は橋で結ばれ、海の色が場所ごとに変わります。",
+        "en": "Islands large and small strung across the sea, linked by bridges, the water changing colour from place to place.",
+        "zh-TW": "大小島嶼在海上相連，以橋樑串起，海水顏色隨處變化。"
+      }
+    }
+  ]
+}

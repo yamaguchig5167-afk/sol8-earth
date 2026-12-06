@@ -1,0 +1,20 @@
+{
+  "id": "customer-id",
+  "name": "顧客名（管理用・画面には出ない）",
+  "content": "kumamoto",
+  "brandLine": "画面左下の小さな表記（施設名など。空なら出さない）",
+  "tour": ["aso-caldera", "daikanbo", "kusasenri", "nakadake", "shirakawa", "ezuko", "kumamoto-castle", "kumagawa", "amakusa"],
+  "languages": ["ja", "en", "zh-TW"],
+  "defaultLang": "ja",
+  "qr": {
+    "enabled": true,
+    "defaultUrl": "https://example.com/?spot={name}",
+    "spotUrls": { "daikanbo": "https://example.com/daikanbo" },
+    "label": { "ja": "スマホで、予約ページをひらく" },
+    "utm": { "source": "sol8earth", "medium": "maxhub", "campaign": "customer-id" }
+  },
+  "features": { "clouds": true, "seasons": true, "lowStimulus": false },
+  "exaggeration": 1.5,
+  "idleSeconds": 90,
+  "dwellSeconds": 16
+}

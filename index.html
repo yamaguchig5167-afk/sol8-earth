@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cyberjapandata.gsi.go.jp https://s3.amazonaws.com/elevation-tiles-prod/ https://gibs.earthdata.nasa.gov; connect-src 'self' https://cyberjapandata.gsi.go.jp https://s3.amazonaws.com/elevation-tiles-prod/ https://gibs.earthdata.nasa.gov; worker-src 'self' blob:; base-uri 'none'; form-action 'none'">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="robots" content="noindex">
+  <title>Sol8 EARTH KUMAMOTO</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="./styles/earth.css">
+</head>
+<body data-mode="boot" data-lang="ja">
+  <canvas id="space" aria-hidden="true"></canvas>
+  <div id="map" aria-label="熊本の立体地形"></div>
+  <div id="fx"></div>
+  <div id="pins" class="pins"></div>
+
+  <div class="loading" id="loading" role="status">
+    <p class="loading__brand">Sol8 EARTH</p>
+    <p class="loading__line" data-t="tagline">地球を、体験する。</p>
+  </div>
+
+  <header class="brandmark" id="brandmark">
+    <span class="brandmark__name">Sol8 EARTH</span>
+    <span class="brandmark__series" id="series">KUMAMOTO</span>
+  </header>
+
+  <p class="credit" id="credit"></p>
+
+  <section class="attract" id="attract" aria-live="polite">
+    <p class="attract__eyebrow" id="packTitle">空から巡る熊本</p>
+    <h1 class="attract__title" data-t="tagline">地球を、体験する。</h1>
+    <p class="attract__hint"><span class="attract__ring" aria-hidden="true"></span><span data-t="hint">画面にふれると、自由に動かせます</span></p>
+  </section>
+
+  <article class="caption" id="caption" aria-live="polite" hidden>
+    <p class="caption__meta"><span class="caption__index" id="capIndex">01 / 09</span><span class="caption__area" id="capArea"></span></p>
+    <h2 class="caption__name" id="capName"></h2>
+    <p class="caption__sub" id="capSub"></p>
+    <p class="caption__text" id="capText"></p>
+    <p class="caption__elev" id="capElev" hidden></p>
+  </article>
+
+  <aside class="qr" id="qr" hidden>
+    <div class="qr__code" id="qrCode"></div>
+    <p class="qr__label" id="qrLabel" data-t="qr">スマホで、この場所をひらく</p>
+  </aside>
+
+  <section class="sheet" id="sheetPlaces" hidden aria-labelledby="sheetPlacesTitle">
+    <h2 class="sheet__title" id="sheetPlacesTitle" data-t="places">場所</h2>
+    <div class="places" id="placeList"></div>
+  </section>
+
+  <section class="sheet" id="sheetSky" hidden aria-labelledby="sheetSkyTitle">
+    <h2 class="sheet__title" id="sheetSkyTitle" data-t="sky">空と季節</h2>
+    <div class="sheet__row"><p class="sheet__label" data-t="timeTitle">時間</p><div class="seg" id="timeSeg"></div></div>
+    <div class="sheet__row" id="seasonRow"><p class="sheet__label" data-t="seasonTitle">季節</p><div class="seg" id="seasonSeg"></div></div>
+    <div class="sheet__row" id="cloudRow"><p class="sheet__label" data-t="clouds">雲海</p><div class="seg" id="cloudSeg"></div></div>
+    <p class="sheet__note" data-t="effectNote"></p>
+  </section>
+
+  <section class="sheet" id="sheetAbout" hidden aria-labelledby="sheetAboutTitle">
+    <h2 class="sheet__title" id="sheetAboutTitle" data-t="about">出典</h2>
+    <dl class="sources" id="sources"></dl>
+    <p class="sheet__note" id="heightNote"></p>
+  </section>
+
+  <nav class="band" id="band" aria-label="操作">
+    <button class="btn btn--primary" id="btnTour" type="button"><span class="btn__icon" id="tourIcon" aria-hidden="true"></span><span id="tourLabel">めぐる</span></button>
+    <button class="btn" id="btnPlaces" type="button" aria-controls="sheetPlaces" aria-expanded="false"><span class="btn__icon btn__icon--pin" aria-hidden="true"></span><span data-t="places">場所</span></button>
+    <button class="btn" id="btnSky" type="button" aria-controls="sheetSky" aria-expanded="false"><span class="btn__icon btn__icon--sun" aria-hidden="true"></span><span data-t="sky">空と季節</span></button>
+    <span class="band__spacer"></span>
+    <div class="langs" id="langs" role="group" aria-label="言語"></div>
+    <button class="btn btn--quiet" id="btnAbout" type="button" aria-controls="sheetAbout" aria-expanded="false"><span class="btn__icon btn__icon--info" aria-hidden="true"></span><span data-t="about">出典</span></button>
+  </nav>
+
+  <p class="brandline" id="brandline" hidden></p>
+  <div class="netbar" id="netbar" hidden><span class="netbar__dot" aria-hidden="true"></span><span data-t="offline"></span></div>
+  <div class="fps" id="fps" hidden></div>
+
+  <div class="idle" id="idle" hidden role="dialog" aria-modal="true" aria-labelledby="idleTitle">
+    <div class="idle__card">
+      <p class="idle__title" id="idleTitle" data-t="stillHere">まだ ご覧になりますか？</p>
+      <p class="idle__count"><span id="idleCount">10</span> <span data-t="backSoon"></span></p>
+      <button class="btn btn--primary" id="idleContinue" type="button" data-t="continue">続ける</button>
+    </div>
+  </div>
+
+  <div class="fallback" id="fallback" hidden>
+    <img class="fallback__img" id="fallbackImg" alt="">
+    <p class="fallback__note" data-t="fallbackNote"></p>
+  </div>
+
+  <noscript>この展示には JavaScript が必要です。</noscript>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

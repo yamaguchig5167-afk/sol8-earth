@@ -1,0 +1,158 @@
+{
+  "id": "earth",
+  "series": "Sol8 EARTH GLOBE",
+  "title": {
+    "ja": "宇宙から熊本、そして台湾へ",
+    "en": "From Space to Kumamoto and Taiwan",
+    "zh-TW": "從太空到熊本，再到台灣"
+  },
+  "home": {
+    "lng": 130.93,
+    "lat": 32.72,
+    "zoom": 8.6,
+    "pitch": 55,
+    "bearing": 20
+  },
+  "bounds": [
+    [
+      -180,
+      -85
+    ],
+    [
+      180,
+      85
+    ]
+  ],
+  "sunAt": {
+    "lat": 32.88,
+    "lng": 131.0
+  },
+  "elevationSource": "熊本の場所：国土地理院 標高API（2026-12-06 取得）／世界の場所：本文に出典を記載",
+  "include": [
+    "kumamoto"
+  ],
+  "globe": {
+    "space": {
+      "lng": 178,
+      "lat": 22,
+      "zoom": 1.35,
+      "pitch": 0,
+      "bearing": 0
+    },
+    "spinDegrees": 44
+  },
+  "spots": [
+    {
+      "id": "kikuyo-jasm",
+      "area": {
+        "ja": "菊陽",
+        "en": "Kikuyo",
+        "zh-TW": "菊陽"
+      },
+      "name": {
+        "ja": "菊陽の半導体工場",
+        "en": "Kikuyo Semiconductor Fab",
+        "zh-TW": "菊陽半導體工廠"
+      },
+      "lng": 130.8433,
+      "lat": 32.8865,
+      "elevation": null,
+      "camera": {
+        "lng": 130.828,
+        "lat": 32.858,
+        "zoom": 12.6,
+        "pitch": 64,
+        "bearing": 20
+      },
+      "text": {
+        "ja": "TSMCが過半を出資するJASMの工場。2024年末に量産が始まりました。阿蘇から流れる地下水にめぐまれた土地です。",
+        "en": "The JASM fab, majority-owned by TSMC, began mass production at the end of 2024 — on land blessed with groundwater flowing from Aso.",
+        "zh-TW": "由台積電過半出資的JASM工廠，2024年底開始量產。這片土地擁有來自阿蘇的豐沛地下水。"
+      }
+    },
+    {
+      "id": "hsinchu",
+      "area": {
+        "ja": "台湾・新竹",
+        "en": "Hsinchu, Taiwan",
+        "zh-TW": "台灣・新竹"
+      },
+      "name": {
+        "ja": "新竹サイエンスパーク",
+        "en": "Hsinchu Science Park",
+        "zh-TW": "新竹科學園區"
+      },
+      "lng": 121.01,
+      "lat": 24.78,
+      "elevation": null,
+      "camera": {
+        "lng": 120.95,
+        "lat": 24.55,
+        "zoom": 9.0,
+        "pitch": 64,
+        "bearing": 15
+      },
+      "text": {
+        "ja": "台湾で最初のサイエンスパーク。TSMCの本社と工場があり、半導体の会社が集まっています。熊本から約1,300km。",
+        "en": "Taiwan's first science park, home to TSMC's headquarters and fabs and a cluster of chip companies. About 1,300 km from Kumamoto.",
+        "zh-TW": "台灣第一個科學園區，設有台積電總部與晶圓廠，半導體企業聚集。距離熊本約1,300公里。"
+      }
+    },
+    {
+      "id": "taichung",
+      "area": {
+        "ja": "台湾・台中",
+        "en": "Taichung, Taiwan",
+        "zh-TW": "台灣・台中"
+      },
+      "name": {
+        "ja": "中部サイエンスパーク",
+        "en": "Central Taiwan Science Park",
+        "zh-TW": "中部科學園區"
+      },
+      "lng": 120.6167,
+      "lat": 24.2105,
+      "elevation": null,
+      "camera": {
+        "lng": 120.56,
+        "lat": 23.98,
+        "zoom": 9.0,
+        "pitch": 64,
+        "bearing": 15
+      },
+      "text": {
+        "ja": "台中の科学園区。TSMCの工場があります。",
+        "en": "A science park in Taichung, with TSMC fabs.",
+        "zh-TW": "位於台中的科學園區，設有台積電晶圓廠。"
+      }
+    },
+    {
+      "id": "tainan",
+      "area": {
+        "ja": "台湾・台南",
+        "en": "Tainan, Taiwan",
+        "zh-TW": "台灣・台南"
+      },
+      "name": {
+        "ja": "南部サイエンスパーク",
+        "en": "Southern Taiwan Science Park",
+        "zh-TW": "南部科學園區"
+      },
+      "lng": 120.2736,
+      "lat": 23.1065,
+      "elevation": null,
+      "camera": {
+        "lng": 120.22,
+        "lat": 22.88,
+        "zoom": 9.0,
+        "pitch": 64,
+        "bearing": 15
+      },
+      "text": {
+        "ja": "台南の科学園区。TSMCの工場が複数あります。",
+        "en": "A science park in Tainan, with several TSMC fabs.",
+        "zh-TW": "位於台南的科學園區，設有多座台積電晶圓廠。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "care-gentle",
+  "name": "医療・高齢者施設向け（低刺激）",
+  "content": "kumamoto",
+  "tour": ["aso-caldera", "kusasenri", "shirakawa", "ezuko", "kumamoto-castle", "amakusa"],
+  "languages": ["ja"],
+  "defaultLang": "ja",
+  "qr": { "enabled": false },
+  "features": { "clouds": true, "seasons": true, "lowStimulus": true },
+  "exaggeration": 1.3,
+  "idleSeconds": 300,
+  "dwellSeconds": 28
+}
