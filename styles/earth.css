@@ -79,6 +79,8 @@ body:not([data-mode="attract"]) .attract { opacity: 0; transform: translateY(cal
 .caption__text { margin: calc(26 * var(--u)) 0 0; max-width: calc(1040 * var(--u) * var(--scale)); font-size: calc(32 * var(--u) * var(--scale)); line-height: 1.7; }
 .caption__elev { display: inline-flex; gap: calc(14 * var(--u)); align-items: baseline; margin: calc(22 * var(--u)) 0 0; font-size: calc(26 * var(--u) * var(--scale)); color: var(--ice); }
 .caption__elev strong { font-size: calc(44 * var(--u) * var(--scale)); font-weight: 400; color: var(--mist); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+.caption__links { margin: calc(26 * var(--u)) 0 0; }
+.caption__earth { text-decoration: none; color: var(--mist); text-shadow: none; background: rgba(0,0,0,.28); font-size: calc(28 * var(--u) * var(--scale)); }
 .caption__elev small { font-size: calc(24 * var(--u)); padding: 0 calc(10 * var(--u)); border: 1px solid var(--line); border-radius: calc(6 * var(--u)); }
 
 /* ---------- QR ---------- */
