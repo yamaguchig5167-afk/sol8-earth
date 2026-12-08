@@ -2,7 +2,7 @@
 // 1) 画面一式（precache.json）は、全部取り込めたときだけ新しい版へ切り替える
 // 2) 地理院タイルは保存しない（ブラウザ通常のHTTPキャッシュに任せる）。
 //    事前保存・オフライン同梱は国土地理院への照会後に有効化する（docs/DATA_LICENSES.md）
-const VERSION = '1a5e0140e94f';
+const VERSION = '1ad0bd0213f7';
 const SHELL = `sol8earth-shell-${VERSION}`;
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
