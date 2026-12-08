@@ -26,7 +26,8 @@
   "features": {
     "clouds": true,
     "seasons": true,
-    "lowStimulus": false
+    "lowStimulus": false,
+    "googleEarth": false
   },
   "exaggeration": 1.5,
   "idleSeconds": 90,

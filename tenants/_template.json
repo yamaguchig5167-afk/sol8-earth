@@ -13,7 +13,7 @@
     "label": { "ja": "スマホで、予約ページをひらく" },
     "utm": { "source": "sol8earth", "medium": "maxhub", "campaign": "customer-id" }
   },
-  "features": { "clouds": true, "seasons": true, "lowStimulus": false, "googleEarth": true },
+  "features": { "clouds": true, "seasons": true, "lowStimulus": false, "googleEarth": false },
   "exaggeration": 1.5,
   "idleSeconds": 90,
   "dwellSeconds": 16
