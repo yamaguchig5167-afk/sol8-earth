@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cyberjapandata.gsi.go.jp https://s3.amazonaws.com/elevation-tiles-prod/ https://gibs.earthdata.nasa.gov; connect-src 'self' https://cyberjapandata.gsi.go.jp https://s3.amazonaws.com/elevation-tiles-prod/ https://gibs.earthdata.nasa.gov; worker-src 'self' blob:; base-uri 'none'; form-action 'none'">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Sol8 EARTH</title>
+  <link rel="stylesheet" href="./styles/start.css">
+</head>
+<body>
+  <main class="start">
+    <header class="start__head">
+      <p class="start__brand">Sol8 EARTH</p>
+      <h1 class="start__title">見せたい内容を選んでください</h1>
+    </header>
+    <nav class="start__list" aria-label="見せる内容">
+      <a class="course" href="./">
+        <span class="course__name">熊本を空から巡る</span>
+        <span class="course__text">阿蘇・熊本城・天草など9か所を自動で巡回。ショールーム・受付に置いておく</span>
+        <span class="course__meta">常設向け</span>
+      </a>
+      <a class="course" href="./?tenant=globe">
+        <span class="course__name">宇宙から地球へ</span>
+        <span class="course__text">回る地球から日本へ降りて、熊本を巡る。最初のつかみに</span>
+        <span class="course__meta">試作</span>
+      </a>
+      <a class="course" href="./?tenant=sales-tsmc">
+        <span class="course__name">熊本と台湾の半導体拠点</span>
+        <span class="course__text">宇宙→菊陽→新竹→台中→台南。商談の冒頭に、触らずに流す</span>
+        <span class="course__meta">約80秒</span>
+      </a>
+      <a class="course" href="./?tenant=gov-water">
+        <span class="course__name">阿蘇の水と熊本の暮らし</span>
+        <span class="course__text">阿蘇カルデラ→草千里→白川水源→江津湖→熊本城。庁舎・公共施設のロビー向け</span>
+        <span class="course__meta">5か所</span>
+      </a>
+    </nav>
+    <p class="start__foot">選んだ画面から戻るときは、ブラウザの「戻る」を押してください。全画面にするときは F11 を押します。</p>
+  </main>
+</body>
+</html>

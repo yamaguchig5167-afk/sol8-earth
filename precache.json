@@ -1,5 +1,5 @@
 {
- "version": "221f417f4bbe",
+ "version": "b99ae3aeb00b",
  "files": [
   "admin.html",
   "admin.js",
@@ -15,8 +15,10 @@
   "fallback/index.json",
   "index.html",
   "manifest.webmanifest",
+  "start.html",
   "styles/admin.css",
   "styles/earth.css",
+  "styles/start.css",
   "tenants/_template.json",
   "tenants/care-gentle.json",
   "tenants/default.json",

@@ -1,0 +1,40 @@
+/* 見せる内容を選ぶ入口（MAXHUB で URL を打たずに選ぶ）。展示画面と同じ色と書体 */
+:root {
+  --u: min(calc(100vh / 1080), calc(100vw / 1920));
+  --primary: #08131C;
+  --ice: #A9CBD8;
+  --mist: #E7EEF1;
+  --sun: #D8AF75;
+  --ink-soft: rgba(231, 238, 241, .78);
+  --line: rgba(169, 203, 216, .28);
+  --sans: "BIZ UDPGothic", "BIZ UDPゴシック", "Yu Gothic UI", "Meiryo", "Microsoft JhengHei", "Noto Sans CJK JP", sans-serif;
+  --serif: "BIZ UDPMincho", "BIZ UDP明朝 Medium", "Yu Mincho", "游明朝", "PMingLiU", "Noto Serif CJK JP", serif;
+}
+html, body { margin: 0; min-height: 100%; background: var(--primary); color: var(--mist); font-family: var(--sans); }
+body {
+  background: linear-gradient(180deg, rgba(8,19,28,.55) 0%, rgba(8,19,28,.88) 60%, var(--primary) 100%), url('../fallback/00-day.jpg') center / cover no-repeat fixed;
+  -webkit-user-select: none; user-select: none;
+}
+.start { box-sizing: border-box; min-height: 100vh; padding: calc(96 * var(--u)) 6vw calc(72 * var(--u)); display: flex; flex-direction: column; gap: calc(56 * var(--u)); }
+.start__brand { margin: 0; font-size: calc(30 * var(--u)); letter-spacing: .3em; color: var(--ice); }
+.start__title, .course__name { word-break: auto-phrase; text-wrap: balance; }
+.start__title { margin: calc(16 * var(--u)) 0 0; font-family: var(--serif); font-weight: 500; font-size: calc(72 * var(--u)); letter-spacing: .08em; line-height: 1.25; }
+.start__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(32 * var(--u)); }
+.course {
+  min-height: calc(220 * var(--u)); padding: calc(40 * var(--u)) calc(48 * var(--u)); box-sizing: border-box;
+  display: flex; flex-direction: column; gap: calc(14 * var(--u)); justify-content: center;
+  color: inherit; text-decoration: none; background: rgba(8, 19, 28, .62); border: 1px solid var(--line); border-radius: calc(20 * var(--u));
+  transition: background .2s, border-color .2s, transform .15s;
+}
+.course:hover, .course:focus-visible { background: rgba(8, 19, 28, .82); border-color: var(--ice); outline: none; }
+.course:active { transform: scale(.985); }
+.course__name { font-family: var(--serif); font-size: calc(52 * var(--u)); letter-spacing: .06em; }
+.course__text { font-size: calc(28 * var(--u)); line-height: 1.6; color: var(--ink-soft); word-break: auto-phrase; text-wrap: pretty; }
+.course__meta { font-size: calc(24 * var(--u)); letter-spacing: .12em; color: var(--sun); }
+.start__foot { margin: auto 0 0; font-size: calc(24 * var(--u)); line-height: 1.7; color: var(--ink-soft); word-break: auto-phrase; }
+@media (max-width: 900px) {
+  :root { --u: min(calc(100vw / 600), 1px); }
+  .start__list { grid-template-columns: minmax(0, 1fr); }
+  .course__name { font-size: calc(46 * var(--u)); }
+  .start__title { font-size: calc(56 * var(--u)); }
+}
